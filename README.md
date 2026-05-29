@@ -17,22 +17,28 @@ Negative Aura is a lifestyle clothing brand I founded. This repo documents the f
 ## 📸 Screenshots
 
 ### Home
-![Home](screenshots/home.png)
+<img width="2767" height="1594" alt="download" src="https://github.com/user-attachments/assets/ff2e435a-4d20-4d07-829b-ec412a75c939" />
 
 ### Products
-![Products](screenshots/products.png)
+<img width="1382" height="783" alt="Untitled 1" src="https://github.com/user-attachments/assets/181ba551-1c0e-4a4d-bbf8-f41fa8106ea4" />
 
 ### Prices
-![Prices](screenshots/prices.png)
+<img width="1381" height="727" alt="Untitled 52" src="https://github.com/user-attachments/assets/810a9b04-52bd-47c2-9cad-fdf3292b359b" />
 
 ### About Us
-![About](screenshots/about.png)
+<img width="1377" height="814" alt="Untitled 6" src="https://github.com/user-attachments/assets/3a7fbdfb-97f4-493a-aa0c-bed3becb16cf" />
 
 ### Sales
-![Sales](screenshots/sales.png)
+<img width="1378" height="592" alt="Untitled 50" src="https://github.com/user-attachments/assets/c5b95b5b-17dc-4150-bee4-40d43c79d084" />
+
 
 ### Contacts
-![Contacts](screenshots/contacts.png)
+
+<img width="1381" height="714" alt="Untitled 5" src="https://github.com/user-attachments/assets/8fb56cc4-2961-444d-8150-0be873ccdfa8" />
+
+
+
+
 
 ---
 
