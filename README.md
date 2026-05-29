@@ -116,8 +116,6 @@ aws cloudfront create-invalidation \
   --paths "/*"
 ```
 
-Full infrastructure setup documented in [`infrastructure/setup.md`](infrastructure/setup.md)
-
 ---
 
 ## 💰 Monthly Cost
@@ -133,6 +131,6 @@ Full infrastructure setup documented in [`infrastructure/setup.md`](infrastructu
 
 ## 🔗 Links
 
-- 🌐 [Live Site](http://itss3300504f24ntsegai.s3-website-us-east-1.amazonaws.com)
+- 🌐 [Live Site](https://af19o4udzm.mobirisesite.com)
 - 📸 [Instagram](https://www.instagram.com/nega.tiveaura)
-- 💼 [Portfolio](https://af19o4udzm.mobirisesite.com/)
+
